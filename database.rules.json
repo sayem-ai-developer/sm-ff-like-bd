@@ -1,0 +1,45 @@
+{
+  "rules": {
+    "settings": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.email === 'sayemx690@gmail.com' || root.child('users').child(auth.uid).child('role').val() === 'admin')"
+    },
+    "packages": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.email === 'sayemx690@gmail.com' || root.child('users').child(auth.uid).child('role').val() === 'admin')"
+    },
+    "paymentMethods": {
+      ".read": "auth != null",
+      ".write": "auth != null && (auth.token.email === 'sayemx690@gmail.com' || root.child('users').child(auth.uid).child('role').val() === 'admin')"
+    },
+    "fabItems": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.email === 'sayemx690@gmail.com' || root.child('users').child(auth.uid).child('role').val() === 'admin')"
+    },
+    "users": {
+      ".read": "auth != null && (auth.token.email === 'sayemx690@gmail.com' || root.child('users').child(auth.uid).child('role').val() === 'admin')",
+      "$uid": {
+        ".read": "auth != null && (auth.uid === $uid || auth.token.email === 'sayemx690@gmail.com' || root.child('users').child(auth.uid).child('role').val() === 'admin')",
+        ".write": "auth != null && ((auth.token.email === 'sayemx690@gmail.com' || root.child('users').child(auth.uid).child('role').val() === 'admin') || (auth.uid === $uid && ((!data.exists() && newData.child('wallet').val() === 0 && (newData.child('role').val() === 'user' || (auth.token.email === 'sayemx690@gmail.com' && newData.child('role').val() === 'admin'))) || (data.exists() && newData.child('role').val() === data.child('role').val() && newData.child('wallet').val() >= 0 && newData.child('wallet').val() <= (data.child('wallet').exists() ? data.child('wallet').val() : 0)))))"
+      }
+    },
+    "orders": {
+      ".read": "auth != null",
+      "$orderId": {
+        ".write": "auth != null && ((auth.token.email === 'sayemx690@gmail.com' || root.child('users').child(auth.uid).child('role').val() === 'admin') || (!data.exists() && newData.child('uid').val() === auth.uid && newData.child('status').val() === 'Running') || (data.exists() && data.child('uid').val() === auth.uid && newData.child('status').val() === 'Complete'))"
+      }
+    },
+    "deposits": {
+      ".read": "auth != null",
+      "$depositId": {
+        ".write": "auth != null && ((auth.token.email === 'sayemx690@gmail.com' || root.child('users').child(auth.uid).child('role').val() === 'admin') || (!data.exists() && newData.child('uid').val() === auth.uid && newData.child('status').val() === 'Pending' && newData.child('amount').val() > 0))"
+      }
+    },
+    "transactions": {
+      ".read": "auth != null",
+      "$txId": {
+        ".write": "auth != null && ((auth.token.email === 'sayemx690@gmail.com' || root.child('users').child(auth.uid).child('role').val() === 'admin') || (!data.exists() && newData.child('uid').val() === auth.uid && ((newData.child('type').val() === 'Purchase' && newData.child('status').val() === 'Completed') || (newData.child('type').val() === 'Deposit' && newData.child('status').val() === 'Pending'))))"
+      }
+    }
+  }
+}

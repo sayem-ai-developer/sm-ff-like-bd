@@ -1,0 +1,8 @@
+node_modules/
+build/
+# dist/ is committed: Cloudflare Pages deploys the pre-built site (Build command: exit 0).
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example

@@ -1,0 +1,59 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="glass-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F87171" stop-opacity="0.92" />
+      <stop offset="48%" stop-color="#DC2626" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#991B1B" stop-opacity="0.94" />
+    </linearGradient>
+    <linearGradient id="glass-sheen" x1="10" y1="4" x2="46" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.46" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="glass-rim" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.48" />
+    </linearGradient>
+    <linearGradient id="emblem-fill" x1="20" y1="22" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FEE2E2" stop-opacity="0.94" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Transparent Frosted Glass Container -->
+  <rect x="3" y="3" width="58" height="58" rx="18" fill="url(#glass-bg)" />
+
+  <!-- Top-left Specular Glass Reflection -->
+  <path
+    d="M21 3.8H43C52.5 3.8 60.2 11.5 60.2 21V24.5C46 19.5 25 22.5 3.8 31.5V21C3.8 11.5 11.5 3.8 21 3.8Z"
+    fill="url(#glass-sheen)"
+  />
+
+  <!-- Frosted Inner Glass Rim -->
+  <rect x="3.9" y="3.9" width="56.2" height="56.2" rx="17.1" stroke="url(#glass-rim)" stroke-width="1.8" />
+
+  <!-- Faceted Diamond Glass Crest -->
+  <path
+    d="M32 11.5L51.5 24.5L32 52.5L12.5 24.5L32 11.5Z"
+    fill="#FFFFFF"
+    fill-opacity="0.12"
+    stroke="#FFFFFF"
+    stroke-opacity="0.42"
+    stroke-width="1.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Crisp Vector Like (Thumbs-Up) Emblem -->
+  <rect x="19.5" y="30" width="5" height="12.5" rx="2" fill="url(#emblem-fill)" />
+  <path
+    d="M27 30.2V40.8C27 41.8 27.8 42.5 28.8 42.5H38.5C39.8 42.5 41 41.7 41.4 40.4L43.4 33.8C43.9 32.1 42.7 30.4 40.9 30.4H35.6L36.6 25.5C36.9 24.1 36.1 22.8 34.8 22.4C33.9 22.1 33 22.5 32.4 23.2L27.5 29C27.2 29.4 27 29.8 27 30.2Z"
+    fill="url(#emblem-fill)"
+  />
+
+  <!-- Corner Highlight Spark -->
+  <path
+    d="M47 13L48.1 15.6L50.7 16.7L48.1 17.8L47 20.4L45.9 17.8L43.3 16.7L45.9 15.6L47 13Z"
+    fill="#FFFFFF"
+    fill-opacity="0.92"
+  />
+</svg>

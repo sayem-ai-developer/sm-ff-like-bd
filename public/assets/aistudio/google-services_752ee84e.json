@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "229084961303",
+    "firebase_url": "https://sm-like-bd-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "sm-like-bd",
+    "storage_bucket": "sm-like-bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:229084961303:android:32d502c0370c78e3ac1a52",
+        "android_client_info": {
+          "package_name": "com.sm.ff.like.bd"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "229084961303-batldgpsemq65rp849p41s2j0a54k6it.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfj3JYFg1-P4IBfD99dbth0gOaWte1Oio"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "229084961303-batldgpsemq65rp849p41s2j0a54k6it.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

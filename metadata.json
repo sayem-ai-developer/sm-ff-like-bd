@@ -1,0 +1,6 @@
+{
+  "name": "SM FF LIKE BD",
+  "description": "FREE FIRE LIKE BUY WEBSITE",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
